@@ -1,0 +1,165 @@
+
+body {
+    background: linear-gradient(135deg, #232526 0%, #414345 100%);
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Roboto', 'Arial', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.calculator-container {
+    background: #2c2c2c;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.7);
+    padding: 36px 28px;
+    max-width: 370px;
+    width: 100%;
+    text-align: center;
+    border: 3px solid #bfa76a;
+    position: relative;
+}
+
+
+h1 {
+    color: #bfa76a;
+    font-size: 2.3em;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 0 #232526, 0 0 8px #bfa76a;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 2px;
+}
+
+
+.calculator {
+    background: #232526;
+    border-radius: 14px;
+    padding: 20px 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.5);
+}
+
+
+#display {
+    width: 92%;
+    height: 50px;
+    font-size: 1.6em;
+    border-radius: 10px;
+    border: 2px solid #bfa76a;
+    margin-bottom: 18px;
+    text-align: right;
+    padding: 10px;
+    background: #1a1a1a;
+    color: #bfa76a;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+
+.btn {
+    background: #414345;
+    color: #bfa76a;
+    font-size: 1.3em;
+    border: 2px solid #bfa76a;
+    border-radius: 50%;
+    width: 58px;
+    height: 58px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s, color 0.2s;
+    outline: none;
+    font-family: inherit;
+    position: relative;
+}
+
+.btn:active {
+    background: #bfa76a;
+    color: #232526;
+    transform: scale(0.95);
+}
+
+.btn.operator {
+    background: #bfa76a;
+    color: #232526;
+    border: 2px solid #bfa76a;
+}
+
+.btn.equal {
+    background: #6a4e23;
+    color: #fff;
+    grid-column: span 4;
+    border-radius: 16px;
+    height: 48px;
+    font-size: 1.4em;
+    margin-top: 10px;
+    border: 2px solid #bfa76a;
+    box-shadow: 0 2px 8px rgba(191,167,106,0.18);
+}
+
+.btn.equal:active {
+    background: #bfa76a;
+    color: #232526;
+}
+
+
+@media (max-width: 500px) {
+    .calculator-container {
+        padding: 16px 4px;
+        max-width: 98vw;
+    }
+    .calculator {
+        padding: 8px 2px;
+    }
+    #display {
+        font-size: 1.1em;
+        height: 36px;
+    }
+    .btn {
+        width: 40px;
+        height: 40px;
+        font-size: 1em;
+    }
+    .btn.equal {
+        height: 36px;
+        font-size: 1.1em;
+    }
+}
+
+
+/* Elementos decorativos de guerreiros espartanos */
+.calculator-container::before {
+    content: "\2694"; /* Espada cruzada */
+    font-size: 2.5em;
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: #bfa76a;
+    text-shadow: 0 0 8px #232526;
+}
+.calculator-container::after {
+    content: "\1F6E1"; /* Escudo */
+    font-size: 2.5em;
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    color: #bfa76a;
+    text-shadow: 0 0 8px #232526;
+}
+
+.footer-credit {
+    width: 100%;
+    text-align: center;
+    color: #bfa76a;
+    font-size: 1.1em;
+    margin-top: 18px;
+    font-family: 'Cinzel', serif;
+    letter-spacing: 1px;
+    background: none;
+}
